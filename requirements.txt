@@ -1,0 +1,20 @@
+# py-mcp-call 核心依赖
+requests>=2.28.0
+websockets>=11.0.0
+asyncio-mqtt>=0.16.0
+pydantic>=2.0.0
+
+# 可选依赖 - 用于增强功能
+aiohttp>=3.8.0          # 异步HTTP客户端
+httpx>=0.24.0           # 现代HTTP客户端
+click>=8.0.0            # 命令行工具
+rich>=13.0.0            # 终端美化
+tqdm>=4.64.0            # 进度条
+colorama>=0.4.6         # 终端颜色支持
+
+# 开发和测试依赖
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0

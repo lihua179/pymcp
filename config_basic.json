@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "zai-mcp-server": {
+      "autoApprove": [
+        "analyze_image"
+      ],
+      "timeout": 60,
+      "type": "stdio",
+      "command": "C:\\ai\\nodejs\\npx.cmd",
+      "args": [
+        "-y",
+        "@z_ai/mcp-server"
+      ],
+      "env": {
+        "Z_AI_API_KEY": "c705862b38494530b84c3bdb52d4ec71.lPLGblwvPJUobzsK",
+        "Z_AI_MODE": "ZHIPU"
+      }
+    },
+    "windows-cli": {
+      "command": "C:\\ai\\nodejs\\npx.cmd",
+      "args": [
+        "-y",
+        "@simonb97/server-win-cli"
+      ],
+      "autoApprove": [
+        "access_mcp_resource"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "C:\\ai\\nodejs\\npx.cmd",
+      "args": [
+        "chrome-devtools-mcp@latest"
+      ],
+      "timeout": 30,
+      "autoApprove": [
+        "start_browser"
+      ]
+    }
+  }
+}
